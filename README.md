@@ -1,0 +1,2 @@
+# ClinicaDental_Dorado_Lopez_JuanCarlos
+examen sequelize
